@@ -99,7 +99,7 @@ It should now show up in the dropdown as "OpenJDK (version) 64-Bit"
 
 ## What version of Java do I need?
 
-The error/warning message should tell you.
+The error/warning message should tell you, for example:
 
 ![](https://github.com/zlepper/itlt/raw/1.16-2.0-rewrite/docs/guides/technic-launcher/min-java-ver-warning-example.png)
 
