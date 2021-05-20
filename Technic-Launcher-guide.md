@@ -23,11 +23,15 @@ Step 2) Click "JAVA SETTINGS"
 
 ## More allocated RAM recommended/required
 
+Follow steps 1 and 2 [here](#memory)
+
 Step 3) Next to "Memory", click on the dropdown and pick a *higher* number
 
 If you can't go higher than 1GB, [you need 64bit Java](#64bit-java-recommendedrequired).
 
 ## Less allocated RAM recommended/required
+
+Follow steps 1 and 2 [here](#memory)
 
 Step 3) Next to "Memory", click on the dropdown and pick a *lower* number
 
