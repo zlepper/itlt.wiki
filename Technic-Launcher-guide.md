@@ -116,7 +116,7 @@ If the game won't start at all, check that you started it with a supported versi
 | 1.6-1.11          | 6                              | 8                              |
 | 1.5 and older     | 6                              | 7                              |
 
-*Needs custom Java args - see step 4 of the [Java section](https://github.com/zlepper/itlt/wiki/Technic-Launcher-guide#java)
+*Needs custom Java args to run on Java 16 - see step 4 of the [Java section](https://github.com/zlepper/itlt/wiki/Technic-Launcher-guide#java). Works out of the box with Java 15.
 
 ## How to get Java
 
