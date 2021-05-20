@@ -1,5 +1,3 @@
-# Technic Launcher guide
-
 - [Memory](#memory)
     - [More allocated RAM recommended/required](#more-allocated-ram-recommendedrequired)
     - [Less allocated RAM recommended/required](#less-allocated-ram-recommendedrequired)
