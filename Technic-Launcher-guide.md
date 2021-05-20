@@ -45,11 +45,15 @@ Step 4) **Only if using Minecraft 1.16 *and* Java 16**: Copy and paste this into
 
 ## 64bit Java recommended/required
 
+Follow steps 1 through 3a [here](#java).
+
 Step 3b) Pick a version that has the word "64-Bit" at the end
 
 If you can't see one with "64-Bit", go to the [troubleshooting section](#troubleshooting).
 
 ## Java x or older recommended/required
+
+Follow steps 1 through 3a [here](#java).
 
 Step 3b) Pick a version from the dropdown that is x or older
 
@@ -58,6 +62,8 @@ Step 3b) Pick a version from the dropdown that is x or older
 If you can't see the version you need, go to the [troubleshooting section](#troubleshooting).
 
 ## Java x+ recommended/required
+
+Follow steps 1 through 3a [here](#java).
 
 Step 3b) Pick a version from the dropdown that is x or newer
 
