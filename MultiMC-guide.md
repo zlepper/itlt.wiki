@@ -14,7 +14,7 @@
 
 # Memory
 
-![](memory.png)
+![](https://raw.githubusercontent.com/zlepper/itlt/1.16-2.0-rewrite/docs/guides/multimc/memory.png)
 
 Step 1) Select the modpack you want to edit
 
@@ -46,7 +46,7 @@ Tip: 1GB = 1024MB. For example, for 2GB it's 2 * 1024 = 2048MB.
 
 # Java
 
-![](java.png)
+![](https://raw.githubusercontent.com/zlepper/itlt/1.16-2.0-rewrite/docs/guides/multimc/java.png)
 
 Step 1) Select the modpack you want to edit
 
@@ -96,7 +96,7 @@ If you can't see the version you need, go to the [troubleshooting section](#trou
 
 First, make sure you've downloaded and installed the version you need in the ["How to get Java"](#how-to-get-java) section
 
-![](java2.png)
+![](https://raw.githubusercontent.com/zlepper/itlt/1.16-2.0-rewrite/docs/guides/multimc/java2.png)
 
 Step 1) Select the modpack you want to edit
 
