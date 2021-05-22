@@ -101,7 +101,7 @@ It should now show up in the dropdown as "OpenJDK (version) 64-Bit"
 
 The error/warning message should tell you, for example:
 
-![](https://github.com/zlepper/itlt/raw/1.16-2.0-rewrite/docs/guides/technic-launcher/min-java-ver-warning-example.png)
+![](https://github.com/zlepper/itlt/raw/1.16-2.0-rewrite/docs/guides/itlt/min-java-ver-warning-example.png)
 
 If it just says "64bit Java" but doesn't say the version, assume the same version as you're currently using.
 
@@ -130,7 +130,7 @@ Step 2) Restart the Technic Launcher
 
 ### Java 11 or 16
 
-![](https://github.com/zlepper/itlt/raw/1.16-2.0-rewrite/docs/guides/technic-launcher/download-and-install.png)
+![](https://github.com/zlepper/itlt/raw/1.16-2.0-rewrite/docs/guides/adoptopenjdk/download-and-install.png)
 
 Click [here](https://adoptopenjdk.net/index.html?jvmVariant=hotspot) to go to the Java downloads page
 
