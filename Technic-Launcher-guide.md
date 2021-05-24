@@ -15,7 +15,7 @@
 
 # Memory
 
-![](https://github.com/zlepper/itlt/raw/1.16-2.0-rewrite/docs/guides/technic-launcher/memory.png)
+![](https://github.com/zlepper/itlt/raw/gh-pages/docs/guides/technic-launcher/memory.png)
 
 Step 1) Click "Launcher Options ⚙"
 
@@ -37,7 +37,7 @@ Step 3) Next to "Memory", click on the dropdown and pick a *lower* number
 
 # Java
 
-![](https://github.com/zlepper/itlt/raw/1.16-2.0-rewrite/docs/guides/technic-launcher/java.png)
+![](https://github.com/zlepper/itlt/raw/gh-pages/docs/guides/technic-launcher/java.png)
 
 Step 1) Click "Launcher Options ⚙"
 
@@ -81,7 +81,7 @@ If you can't see the version you need, go to the [troubleshooting section](#trou
 
 First, make sure you've downloaded and installed the version you need in the ["How to get Java"](#how-to-get-java) section
 
-![](https://github.com/zlepper/itlt/raw/1.16-2.0-rewrite/docs/guides/technic-launcher/java2.png)
+![](https://github.com/zlepper/itlt/raw/gh-pages/docs/guides/technic-launcher/java2.png)
 
 Step 1) Click "Launcher Options ⚙"
 
@@ -101,7 +101,7 @@ It should now show up in the dropdown as "OpenJDK (version) 64-Bit"
 
 The error/warning message should tell you, for example:
 
-![](https://github.com/zlepper/itlt/raw/1.16-2.0-rewrite/docs/guides/itlt/min-java-ver-warning-example.png)
+![](https://github.com/zlepper/itlt/raw/gh-pages/docs/guides/itlt/min-java-ver-warning-example.png)
 
 If it just says "64bit Java" but doesn't say the version, assume the same version as you're currently using.
 
@@ -130,7 +130,7 @@ Step 2) Restart the Technic Launcher
 
 ### Java 11 or 16
 
-![](https://github.com/zlepper/itlt/raw/1.16-2.0-rewrite/docs/guides/adoptopenjdk/download-and-install.png)
+![](https://github.com/zlepper/itlt/raw/gh-pages/docs/guides/adoptopenjdk/download-and-install.png)
 
 Click [here](https://adoptopenjdk.net/index.html?jvmVariant=hotspot) to go to the Java downloads page
 
@@ -148,7 +148,7 @@ Step 6) Click next and click "Install". Restart the Technic Launcher when finish
 
 ### Java 12, 13, 14 or 15
 
-![](https://github.com/zlepper/itlt/raw/1.16-2.0-rewrite/docs/guides/adoptopenjdk/adoptopenjdk-archive.png)
+![](https://github.com/zlepper/itlt/raw/gh-pages/docs/guides/adoptopenjdk/adoptopenjdk-archive.png)
 
 Step 1) Choose the version you want
 
