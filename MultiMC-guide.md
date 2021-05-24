@@ -14,7 +14,7 @@
 
 # Memory
 
-![](https://raw.githubusercontent.com/zlepper/itlt/1.16-2.0-rewrite/docs/guides/multimc/memory.png)
+![](https://raw.githubusercontent.com/zlepper/itlt/gh-pages/docs/guides/multimc/memory.png)
 
 Step 1) Select the modpack you want to edit
 
@@ -46,7 +46,7 @@ Tip: 1GB = 1024MB. For example, for 2GB it's 2 * 1024 = 2048MB.
 
 # Java
 
-![](https://raw.githubusercontent.com/zlepper/itlt/1.16-2.0-rewrite/docs/guides/multimc/java.png)
+![](https://raw.githubusercontent.com/zlepper/itlt/gh-pages/docs/guides/multimc/java.png)
 
 Step 1) Select the modpack you want to edit
 
@@ -96,7 +96,7 @@ If you can't see the version you need, go to the [troubleshooting section](#trou
 
 First, make sure you've downloaded and installed the version you need in the ["How to get Java"](#how-to-get-java) section
 
-![](https://raw.githubusercontent.com/zlepper/itlt/1.16-2.0-rewrite/docs/guides/multimc/java2.png)
+![](https://raw.githubusercontent.com/zlepper/itlt/gh-pages/docs/guides/multimc/java2.png)
 
 Step 1) Select the modpack you want to edit
 
@@ -120,7 +120,7 @@ The textbox under the "Java installation" checkbox should now be filled with the
 
 The error/warning message should tell you, for example:
 
-![](https://github.com/zlepper/itlt/raw/1.16-2.0-rewrite/docs/guides/itlt/min-java-ver-warning-example.png)
+![](https://github.com/zlepper/itlt/raw/gh-pages/docs/guides/itlt/min-java-ver-warning-example.png)
 
 If it just says "64bit Java" but doesn't say the version, assume the same version as you're currently using.
 
@@ -141,7 +141,7 @@ If the game won't start at all, check that you started it with a supported versi
 
 ### Java 8, 11 or 16
 
-![](https://github.com/zlepper/itlt/raw/1.16-2.0-rewrite/docs/guides/adoptopenjdk/download-and-install.png)
+![](https://github.com/zlepper/itlt/raw/gh-pages/docs/guides/adoptopenjdk/download-and-install.png)
 
 Click [here](https://adoptopenjdk.net/index.html?jvmVariant=hotspot) to go to the Java downloads page
 
@@ -159,7 +159,7 @@ Step 6) Click next and click "Install". Restart MultiMC when finished
 
 ### Java 12, 13, 14 or 15
 
-![](https://github.com/zlepper/itlt/raw/1.16-2.0-rewrite/docs/guides/adoptopenjdk/adoptopenjdk-archive.png)
+![](https://github.com/zlepper/itlt/raw/gh-pages/docs/guides/adoptopenjdk/adoptopenjdk-archive.png)
 
 Step 1) Choose the version you want
 
