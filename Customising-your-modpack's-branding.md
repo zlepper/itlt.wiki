@@ -37,7 +37,7 @@ Recommended embedded size variations include: 256x, 192x, 160x, 128x, 96x, 80x, 
 
 *Don't* simply resize existing sizes to make more variations as that just wastes space, itlt will automatically resize the closest available size for you.
 
-You may find an example icon file [here]().
+You may find an example icon file [here](https://github.com/zlepper/itlt/blob/gh-pages/docs/guides/itlt/icon.ico).
 
 This icon file is used for testing itlt and includes unique text for each icon size to help easily distinguish them. You probably want to use the same icon for each size, merely adapting it to the pixel budget rather than having completely different designs for each size, but you're the boss.
 
@@ -48,7 +48,7 @@ Ideally you should use ICO if you have multiple sizes, PNG if you have only one 
 | Format | Supported embedded sizes             | Supports multiple sizes in same file? |
 | ------ | ------------------------------------ | ------------------------------------- |
 | ICO    | Any                                  | Yes
-| ICNS   | 512x, 256x, 128x, 64x, 48x, 32x, 16x | Yes
+| ICNS   | 48x, 32x, 16x                        | Yes
 | PNG    | Any                                  | No 
 
 ## Auto-detected icon
@@ -61,7 +61,7 @@ Vanilla Minecraft on Windows and Linux uses two fixed icon sizes: 16px² and 32p
 
 On MacOS, it uses an ICNS file embedded in the jar that has sizes that go up to 256px² - significantly higher.
 
-itlt grabs the ICNS file from the running game, splits each of its sizes into their own images and converts them all into a format that GLFW accepts. This allows for a much higher quality icon on Windows and Linux, especially when using a high resolution display.
+itlt grabs the ICNS file from the running game, splits each of its sizes into their own images and converts them all into a format that GLFW accepts. This allows for a higher quality icon on Windows and Linux, especially when using a high resolution display.
 
 When no custom icon is provided and auto-detection fails or is disabled, the enhanced vanilla icon is used by default. You can turn this off and revert to Vanilla behaviour of a max 32px icon if you prefer.
 
