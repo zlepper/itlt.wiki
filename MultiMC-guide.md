@@ -129,12 +129,13 @@ If the game won't start at all, check that you started it with a supported versi
 | Minecraft version | Minimum supported Java version | Maximum supported Java version |
 | ----------------- | ------------------------------ | ------------------------------ |
 | 1.17              | 16                             | ?                              |
-| 1.16.4-1.16.5     | 8                              | 16*                            |
+| 1.16.5            | 8                              | 16*                            |
+| 1.16.4            | 8                              | 15                             |
 | 1.15-1.16.3       | 8                              | 14                             |
 | 1.13-1.14         | 8                              | 10                             |
 | 1.12              | 8                              | 8                              |
-| 1.6-1.11          | 6                              | 8                              |
-| 1.5 and older     | 6                              | 7                              |
+| 1.5-1.11          | 6                              | 8                              |
+| 1.4 and older     | 6                              | 7                              |
 
 *Needs custom Java args to run on Java 16 - see step 7 of the [Java section](#java). Works out of the box with Java 15.
 
