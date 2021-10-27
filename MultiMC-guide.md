@@ -110,7 +110,7 @@ Step 5) Make sure that the "Java installation" checkbox is checked
 
 Step 6a) Click on the "Browse..." button
 
-Step 6b) Click on "This PC" -> "Local Disk (C:)" (or where you installed Java) -> "Program Files" -> "AdoptOpenJDK" -> (the version you want to add) -> "bin" -> "javaw.exe" and click on "Open"
+Step 6b) Click on "This PC" -> "Local Disk (C:)" (or where you installed Java) -> "Program Files" -> "AdoptOpenJDK" or "Eclipse Foundation" or "Zulu" -> (the version you want to add) -> "bin" -> "javaw.exe" and click on "Open"
 
 Step 7) Click the "Test" button. If successful, check that the "Java version reported" is the version you expect and that the "Platform reported" contains the number 64.
 
@@ -141,36 +141,40 @@ If the game won't start at all, check that you started it with a supported versi
 
 ## How to get Java
 
-### Java 8, 11 or 16
+### Windows
 
-![](https://github.com/zlepper/itlt/raw/gh-pages/docs/guides/adoptopenjdk/download-and-install.png)
+Step 1) Press `Win` + ``` ` ``` or open Windows Terminal
 
-Click [here](https://adoptopenjdk.net/index.html?jvmVariant=hotspot) to go to the Java downloads page
+*Tip: The ``` ` ``` key is usually on the top left of your keyboard, under the `Esc` key.*
 
-Step 1) Make sure that it says "Download for x64", if it doesn't, follow the instructions for [getting Java 12-15](#java-12-13-14-or-15) but choose the version you want instead of 12
+Step 2) Type `WinGet install --exact (package)` and hit enter, replacing the `(package)` at the end with the version of Java you want:
 
-Step 2) Choose "OpenJDK 8 (LTS)", "OpenJDK 11 (LTS)" or "OpenJDK 16 (Latest)" depending on whether you need Java 8, Java 11 or Java 16, respectively
+| Java version | Package                      |
+| ------------ | ---------------------------- |
+| 17           | `EclipseAdoptium.Temurin.17` |
+| 16           | `EclipseAdoptium.Temurin.16` |
+| 15           | `AdoptOpenJDK.OpenJDK.15`    |
+| 14           | `AdoptOpenJDK.OpenJDK.14`    |
+| 11           | `EclipseAdoptium.Temurin.11` |
+| 8            | `EclipseAdoptium.Temurin.8`  |
+| 7            | `Azul.Zulu.7`                |
 
-Step 3) Choose "HotSpot"
+**Example**: to install Java 11, run `WinGet install --exact EclipseAdoptium.Temurin.11`
 
-Step 4) Click the big blue "Latest release" download button
+Step 3) Press `Win` + ``` ` ``` again or close Windows Terminal
 
-Step 5) Click on "Set JAVA_HOME variable" and "JavaSoft (Oracle) registry keys" options and choose "Will be installed on local hard drive" for each
+### macOS
 
-Step 6) Click next and click "Install". Restart MultiMC when finished
+Click [here](https://www.azul.com/downloads/?os=macos&package=jdk&show-old-builds=true#download-openjdk) to go to the Java download page for macOS
 
-### Java 12, 13, 14 or 15
+Step 1) Choose the version of Java you need
 
-![](https://github.com/zlepper/itlt/raw/gh-pages/docs/guides/adoptopenjdk/adoptopenjdk-archive.png)
+Step 2) For the architecture dropdown, select "x86 64-bit" for Intel Macs and "ARM 64-bit" for Apple Silicon Macs (such as the Apple M1)
 
-Step 1) Choose the version you want
+*Tip: If you're using an Apple Silicon Mac and can't find or select an "ARM 64-bit" architecture for your chosen Java version, use the "x86 64-bit" instead and rely on Rosetta 2*
 
-Step 2) Choose "HotSpot"
+Step 3) Download the first `.dmg` at the top of the list and install it
 
-Step 3) Download the "Windows x64" JRE installer (blue button)*
+### Linux
 
-**Important!** The "Windows x64" downloads aren't always at the bottom of the list, they may be higher up
-
-Step 4) Follow steps 5 and 6 from the instructions for [installing Java 8, 11 or 16](#java-8-11-or-16)
-
-*If you use Linux or macOS, get the one ending in "x64" for Linux or macOS, respectively
+Use your preferred package manager to install the version of Java you need for your distro. Further details are omitted due to the large variety of Linux distros that each have their own separate ways of doing things.
