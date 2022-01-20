@@ -9,8 +9,9 @@
     - [The version I need is not showing up in the dropdown](#the-version-i-need-is-not-showing-up-in-the-dropdown)
     - [What version of Java do I need?](#what-version-of-java-do-i-need)
     - [How to get Java](#how-to-get-java)
-        - [Java 8, 11 or 16](#java-8-11-or-16)
-        - [Java 12, 13, 14 or 15](#java-12-13-14-or-15)
+        - [Windows](#windows)
+        - [macOS](#macos)
+        - [Linux](#linux)
 
 # Memory
 
