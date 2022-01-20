@@ -12,6 +12,10 @@
         - [Windows](#windows)
         - [macOS](#macos)
         - [Linux](#linux)
+            - Debian
+        - [BSD](#bsd)
+            - OpenBSD
+            - FreeBSD
 
 # Memory
 
@@ -143,16 +147,14 @@ If the game won't start at all, check that you started it with a supported versi
 
 ### Windows
 
-Step 1) Press `Win` + ``` ` ``` or open Windows Terminal
-
-*Tip: The ``` ` ``` key is usually on the top left of your keyboard, under the `Esc` key.*
+Step 1) Open Windows Terminal (you can get it [here](https://www.microsoft.com/store/productId/9N0DX20HK701) if you don't already have it)
 
 Step 2) Type `WinGet install --exact (package)` and hit enter, replacing the `(package)` at the end with the version of Java you want:
 
 | Java version | Package                      |
 | ------------ | ---------------------------- |
-| 17           | `EclipseAdoptium.Temurin.17` |
-| 16           | `EclipseAdoptium.Temurin.16` |
+| 17           | `Microsoft.OpenJDK.17`       |
+| 16           | `Microsoft.OpenJDK.16`       |
 | 15           | `AdoptOpenJDK.OpenJDK.15`    |
 | 14           | `AdoptOpenJDK.OpenJDK.14`    |
 | 11           | `EclipseAdoptium.Temurin.11` |
@@ -160,8 +162,6 @@ Step 2) Type `WinGet install --exact (package)` and hit enter, replacing the `(p
 | 7            | `Azul.Zulu.7`                |
 
 **Example**: to install Java 11, run `WinGet install --exact EclipseAdoptium.Temurin.11`
-
-Step 3) Press `Win` + ``` ` ``` again or close Windows Terminal
 
 ### macOS
 
@@ -177,4 +177,81 @@ Step 3) Download the first `.dmg` at the top of the list and install it
 
 ### Linux
 
-Use your preferred package manager to install the version of Java you need for your distro. Further details are omitted due to the large variety of Linux distros that each have their own separate ways of doing things.
+Use your preferred package manager to install the version of Java you need for your distro. Comprehensive details are omitted due to the large variety of Linux distros that each have their own separate ways of doing things, but here's some instructions for a couple of popular ones:
+
+**Debian** (also: Ubuntu, Linux Mint, Pop!_ OS)
+
+Step 1) Open a new Terminal or Shell
+
+Step 2) Add the Zulu repo keys by running the following command in the terminal:
+
+`sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 0xB1998361219BD9C9`
+
+Step 3) Add the Zulu repository so that we can find and install packages from them:
+
+`sudo apt-add-repository 'deb http://repos.azulsystems.com/ubuntu stable main'`
+
+Step 4) Fetch the latest package lists from the installed Aptitude repositories, including the one we just added:
+
+`sudo apt update`
+
+Without this, Aptitude will be unaware of the Zulu repo we just added.
+
+Step 5) Run `sudo apt install zulu-(version)`, replacing (version) with the Java version you want (e.g. `zulu-17` for Java 17, `zulu-8` for Java 8, etc...)
+
+### BSD
+
+**OpenBSD**
+
+Method 1: Pre-compiled JDK packages
+
+Step 1) Use `pkg_info -Q jdk` to get a list of pre-compiled JDK packages. The output should look something like this:
+
+```
+debug-jdk-1.8.0.302.b08.1p0v0
+debug-jdk-11.0.12.7.1v0
+debug-jdk-16.0.2.7.1v0
+jdk-1.8.0.302.b08.1p0v0
+jdk-11.0.12.7.1v0
+jdk-16.0.2.7.1v0
+```
+
+If the Java version you want isn't listed, you'll need to use Method 2 instead.
+
+Step 2) Install with `pkg_add (pkg name)`, using one of the package names listed earlier. For example, `pkg_add jdk-1.8.0.302.b08.1p0v0`
+
+Method 2: Compiling a port
+
+This is a long process, but these resources might help: https://www.openbsd.org/faq/ports/ports.html and https://en.m.wikibooks.org/wiki/Guide_to_Unix/BSD/OpenBSD/As_a_Desktop#Using_ports
+
+**FreeBSD**
+
+Step 1) Use `pkg search jdk` to get a list of pre-compiled JDK packages. It should look something like this:
+
+```
+bootstrap-openjdk11-11.0.5.10.1
+bootstrap-openjdk8-r450802_2
+openjdk11-11.0.13+8.1
+openjdk11-jre-11.0.13+8.1
+openjdk17-17.0.1+12.1
+openjdk8-8.312.07.1
+openjdk8-jre-8.312.07.1
+```
+
+Step 2) Install with `pkg install (pkg name)`, using one of the package names listed earlier. For example, `pkg install openjdk17-17.0.1+12.1`
+
+Step 3) Mount the filesystems OpenJDK needs for full functionality:
+
+```
+mount -t fdescfs fdesc /dev/fd
+mount -t procfs proc /proc
+```
+
+Step 4) Make the mount changes permanent so they're not lost on reboot by editing the text file `/etc/fstab` and inserting the following:
+
+```
+fdesc   /dev/fd     fdescfs     rw  0   0
+proc    /proc       procfs      rw  0   0
+```
+
+Step 5) Run `rehash`
