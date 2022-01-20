@@ -12,10 +12,7 @@
         - [Windows](#windows)
         - [macOS](#macos)
         - [Linux](#linux)
-            - Debian
         - [BSD](#bsd)
-            - OpenBSD
-            - FreeBSD
 
 # Memory
 
