@@ -46,7 +46,7 @@ Step 2) Click "JAVA SETTINGS"
 
 Step 3a) Next to "Minecraft Java Version", click on the dropdown
 
-Step 4) **Only if using Minecraft 1.16.5 *and* Java 16**: Copy and paste this into the "Java Args": `-XX:+IgnoreUnrecognizedVMOptions --add-exports=java.base/sun.security.util=ALL-UNNAMED --add-opens=java.base/java.util.jar=ALL-UNNAMED`
+Step 4) **Only if using Minecraft 1.16.5 *and* Java 16+**: Copy and paste this into the "Java Args": `-XX:+IgnoreUnrecognizedVMOptions --add-exports=java.base/sun.security.util=ALL-UNNAMED --add-opens=java.base/java.util.jar=ALL-UNNAMED`
 
 ## 64bit Java recommended/required
 
@@ -90,7 +90,7 @@ Step 2) Click "JAVA SETTINGS"
 
 Step 3) Click the "Find Another Version" button
 
-Step 4) Click on "This PC" -> "Local Disk (C:)" (or where you installed Java) -> "Program Files" -> "AdoptOpenJDK" -> (the version you want to add) -> "bin"
+Step 4) Click on "This PC" -> "Local Disk (C:)" (or where you installed Java) -> "Program Files" -> "Zulu" -> (the version you want to add) -> "bin"
 
 Step 5) Click on javaw
 
