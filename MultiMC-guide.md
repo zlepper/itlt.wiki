@@ -133,6 +133,7 @@ If the game won't start at all, check that you started it with a supported versi
 
 | Minecraft version | Minimum supported Java version | Maximum supported Java version |
 | ----------------- | ------------------------------ | ------------------------------ |
+| 1.18              | 17                             | ?                              |
 | 1.17              | 16                             | ?                              |
 | 1.16.5            | 8                              | 18*                            |
 | 1.16.4            | 8                              | 15                             |
@@ -149,19 +150,11 @@ If the game won't start at all, check that you started it with a supported versi
 
 Step 1) Open Windows Terminal (you can get it [here](https://www.microsoft.com/store/productId/9N0DX20HK701) if you don't already have it)
 
-Step 2) Type `WinGet install --exact (package)` and hit enter, replacing the `(package)` at the end with the version of Java you want:
+Step 2) Type `WinGet install --exact Azul.Zulu.17` and hit enter, replacing the `17` at the end with the version of Java you want.
 
-| Java version | Package                      |
-| ------------ | ---------------------------- |
-| 17           | `Microsoft.OpenJDK.17`       |
-| 16           | `Microsoft.OpenJDK.16`       |
-| 15           | `AdoptOpenJDK.OpenJDK.15`    |
-| 14           | `AdoptOpenJDK.OpenJDK.14`    |
-| 11           | `EclipseAdoptium.Temurin.11` |
-| 8            | `EclipseAdoptium.Temurin.8`  |
-| 7            | `Azul.Zulu.7`                |
+For example, to install Java 11, run `WinGet install --exact Azul.Zulu.11`
 
-**Example**: to install Java 11, run `WinGet install --exact EclipseAdoptium.Temurin.11`
+Note: For Java 14, you'll need to replace `Azul.Zulu.` with `AdoptOpenJDK.OpenJDK`
 
 ### macOS
 
