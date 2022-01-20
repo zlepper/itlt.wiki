@@ -132,9 +132,9 @@ Step 1) Open Windows Terminal (you can get it [here](https://www.microsoft.com/s
 
 Step 2) Type `WinGet install --exact Azul.Zulu.17` and hit enter, replacing the `17` at the end with the version of Java you want.
 
-Note: For Java 14, you'll need to replace `Azul.Zulu.` with `AdoptOpenJDK.OpenJDK`
+For example, to install Java 11, run `WinGet install --exact Azul.Zulu.11`
 
-**Example**: to install Java 11, run `WinGet install --exact Azul.Zulu.11`
+Note: For Java 14, you'll need to replace `Azul.Zulu.` with `AdoptOpenJDK.OpenJDK`
 
 ### macOS
 
