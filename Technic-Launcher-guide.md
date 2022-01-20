@@ -9,9 +9,13 @@
     - [The version I need is not showing up in the dropdown](#the-version-i-need-is-not-showing-up-in-the-dropdown)
     - [What version of Java do I need?](#what-version-of-java-do-i-need)
     - [How to get Java](#how-to-get-java)
-        - [Java 8](#java-8)
-        - [Java 11 or 16](#java-11-or-16)
-        - [Java 12, 13, 14 or 15](#java-12-13-14-or-15)
+        - [Windows](#windows)
+        - [macOS](#macos)
+        - [Linux](#linux)
+            - Debian
+        - [BSD](#bsd)
+            - OpenBSD
+            - FreeBSD
 
 # Memory
 
@@ -109,57 +113,118 @@ If the game won't start at all, check that you started it with a supported versi
 
 | Minecraft version | Minimum supported Java version | Maximum supported Java version |
 | ----------------- | ------------------------------ | ------------------------------ |
+| 1.18              | 17                             | ?                              |
 | 1.17              | 16                             | ?                              |
-| 1.16.5            | 8                              | 16*                            |
+| 1.16.5            | 8                              | 18*                            |
 | 1.16.4            | 8                              | 15                             |
 | 1.15-1.16.3       | 8                              | 14                             |
 | 1.13-1.14         | 8                              | 10                             |
 | 1.12              | 8                              | 8                              |
-| 1.5-1.11          | 6                              | 8                              |
-| 1.4 and older     | 6                              | 7                              |
+| 1.2.5-1.11        | 6                              | 8                              |
 
 *Needs custom Java args to run on Java 16 - see step 4 of the [Java section](https://github.com/zlepper/itlt/wiki/Technic-Launcher-guide#java). Works out of the box with Java 15.
 
 ## How to get Java
 
-### Java 8
+### Windows
 
-Step 1) Download and install "Windows Offline **(64-Bit)**" on [this page](https://www.java.com/en/download/manual.jsp)*
+Step 1) Open Windows Terminal (you can get it [here](https://www.microsoft.com/store/productId/9N0DX20HK701) if you don't already have it)
 
-Step 2) Restart the Technic Launcher
+Step 2) Type `WinGet install --exact Azul.Zulu.17` and hit enter, replacing the `17` at the end with the version of Java you want.
 
-*If you use Linux, get the Linux one closest to your distro ending in "x64".
+Note: For Java 14, you'll need to replace `Azul.Zulu.` with `AdoptOpenJDK.OpenJDK`
 
-### Java 11 or 16
+**Example**: to install Java 11, run `WinGet install --exact Azul.Zulu.11`
 
-![](https://github.com/zlepper/itlt/raw/gh-pages/docs/guides/adoptopenjdk/download-and-install.png)
+### macOS
 
-Click [here](https://adoptopenjdk.net/index.html?jvmVariant=hotspot) to go to the Java downloads page
+Click [here](https://www.azul.com/downloads/?os=macos&package=jdk&show-old-builds=true#download-openjdk) to go to the Java download page for macOS
 
-Step 1) Make sure that it says "Download for x64", if it doesn't, follow the instructions for [getting Java 12](#java-12-13-14-or-15) but choose version 11 instead of 12
+Step 1) Choose the version of Java you need
 
-Step 2) Choose "OpenJDK 11 (LTS)" or "OpenJDK 16 (Latest)" depending on whether you need Java 11 or Java 16, respectively
+Step 2) For the architecture dropdown, select "x86 64-bit" for Intel Macs and "ARM 64-bit" for Apple Silicon Macs (such as the Apple M1)
 
-Step 3) Choose "HotSpot"
+*Tip: If you're using an Apple Silicon Mac and can't find or select an "ARM 64-bit" architecture for your chosen Java version, use the "x86 64-bit" instead and rely on Rosetta 2*
 
-Step 4) Click the big blue "Latest release" download button
+Step 3) Download the first `.dmg` at the top of the list and install it
 
-Step 5) Click on "Set JAVA_HOME variable" and "JavaSoft (Oracle) registry keys" options and choose "Will be installed on local hard drive" for each
+### Linux
 
-Step 6) Click next and click "Install". Restart the Technic Launcher when finished
+Use your preferred package manager to install the version of Java you need for your distro. Comprehensive details are omitted due to the large variety of Linux distros that each have their own separate ways of doing things, but here's some instructions for a couple of popular ones:
 
-### Java 12, 13, 14 or 15
+**Debian** (also: Ubuntu, Linux Mint, Pop!_ OS)
 
-![](https://github.com/zlepper/itlt/raw/gh-pages/docs/guides/adoptopenjdk/adoptopenjdk-archive.png)
+Step 1) Open a new Terminal or Shell
 
-Step 1) Choose the version you want
+Step 2) Add the Zulu repo keys by running the following command in the terminal:
 
-Step 2) Choose "HotSpot"
+`sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 0xB1998361219BD9C9`
 
-Step 3) Download the "Windows x64" JRE installer (blue button)*
+Step 3) Add the Zulu repository so that we can find and install packages from them:
 
-**Important!** The "Windows x64" downloads aren't always at the bottom of the list, they may be higher up
+`sudo apt-add-repository 'deb http://repos.azulsystems.com/ubuntu stable main'`
 
-Step 4) Follow steps 5 and 6 from the instructions for [installing Java 11 or 16](#java-11-or-16)
+Step 4) Fetch the latest package lists from the installed Aptitude repositories, including the one we just added:
 
-*If you use Linux or macOS, get the one ending in "x64" for Linux or macOS, respectively
+`sudo apt update`
+
+Without this, Aptitude will be unaware of the Zulu repo we just added.
+
+Step 5) Run `sudo apt install zulu-(version)`, replacing (version) with the Java version you want (e.g. `zulu-17` for Java 17, `zulu-8` for Java 8, etc...)
+
+### BSD
+
+**OpenBSD**
+
+Method 1: Pre-compiled JDK packages
+
+Step 1) Use `pkg_info -Q jdk` to get a list of pre-compiled JDK packages. The output should look something like this:
+
+```
+debug-jdk-1.8.0.302.b08.1p0v0
+debug-jdk-11.0.12.7.1v0
+debug-jdk-16.0.2.7.1v0
+jdk-1.8.0.302.b08.1p0v0
+jdk-11.0.12.7.1v0
+jdk-16.0.2.7.1v0
+```
+
+If the Java version you want isn't listed, you'll need to use Method 2 instead.
+
+Step 2) Install with `pkg_add (pkg name)`, using one of the package names listed earlier. For example, `pkg_add jdk-1.8.0.302.b08.1p0v0`
+
+Method 2: Compiling a port
+
+This is a long process, but these resources might help: https://www.openbsd.org/faq/ports/ports.html and https://en.m.wikibooks.org/wiki/Guide_to_Unix/BSD/OpenBSD/As_a_Desktop#Using_ports
+
+**FreeBSD**
+
+Step 1) Use `pkg search jdk` to get a list of pre-compiled JDK packages. It should look something like this:
+
+```
+bootstrap-openjdk11-11.0.5.10.1
+bootstrap-openjdk8-r450802_2
+openjdk11-11.0.13+8.1
+openjdk11-jre-11.0.13+8.1
+openjdk17-17.0.1+12.1
+openjdk8-8.312.07.1
+openjdk8-jre-8.312.07.1
+```
+
+Step 2) Install with `pkg install (pkg name)`, using one of the package names listed earlier. For example, `pkg install openjdk17-17.0.1+12.1`
+
+Step 3) Mount the filesystems OpenJDK needs for full functionality:
+
+```
+mount -t fdescfs fdesc /dev/fd
+mount -t procfs proc /proc
+```
+
+Step 4) Make the mount changes permanent so they're not lost on reboot by editing the text file `/etc/fstab` and inserting the following:
+
+```
+fdesc   /dev/fd     fdescfs     rw  0   0
+proc    /proc       procfs      rw  0   0
+```
+
+Step 5) Run `rehash`
