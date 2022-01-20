@@ -62,7 +62,7 @@ Step 5) Make sure that the "Java installation" checkbox is checked
 
 Step 6a) Click "Auto-detect..."
 
-Step 7) **Only if using Minecraft 1.16.5 *and* Java 16**: Check the "Java arguments" checkbox and then copy and paste this into the textfield below it: `-XX:+IgnoreUnrecognizedVMOptions --add-exports=java.base/sun.security.util=ALL-UNNAMED --add-opens=java.base/java.util.jar=ALL-UNNAMED`
+Step 7) **Only if using Minecraft 1.16.5 *and* Java 16+**: Check the "Java arguments" checkbox and then copy and paste this into the textfield below it: `-XX:+IgnoreUnrecognizedVMOptions --add-exports=java.base/sun.security.util=ALL-UNNAMED --add-opens=java.base/java.util.jar=ALL-UNNAMED`
 
 ## 64bit Java recommended/required
 
@@ -112,7 +112,7 @@ Step 5) Make sure that the "Java installation" checkbox is checked
 
 Step 6a) Click on the "Browse..." button
 
-Step 6b) Click on "This PC" -> "Local Disk (C:)" (or where you installed Java) -> "Program Files" -> "AdoptOpenJDK" or "Eclipse Foundation" or "Zulu" -> (the version you want to add) -> "bin" -> "javaw.exe" and click on "Open"
+Step 6b) Click on "This PC" -> "Local Disk (C:)" (or where you installed Java) -> "Program Files" -> "Zulu" or "AdoptOpenJDK" -> (the version you want to add) -> "bin" -> "javaw.exe" and click on "Open"
 
 Step 7) Click the "Test" button. If successful, check that the "Java version reported" is the version you expect and that the "Platform reported" contains the number 64.
 
