@@ -110,7 +110,7 @@ If the game won't start at all, check that you started it with a supported versi
 
 | Minecraft version | Minimum supported Java version | Maximum supported Java version |
 | ----------------- | ------------------------------ | ------------------------------ |
-| 1.18              | 17                             | ?                              |
+| 1.18-1.19         | 17                             | ?                              |
 | 1.17              | 16                             | ?                              |
 | 1.16.5            | 8                              | 18*                            |
 | 1.16.4            | 8                              | 15                             |
